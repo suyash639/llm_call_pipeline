@@ -1,0 +1,13 @@
+# Ignore Virtual Environment
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Ignore Secrets (CRITICAL)
+.env
+.DS_Store
+
+# (Normally we ignore logs/outputs, but for this assignment, we KEEP them)
+# outputs/  <-- Do NOT uncomment this
+# logs/     <-- Do NOT uncomment this

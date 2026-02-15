@@ -1,0 +1,36 @@
+{
+  "call_id": "CALL-0004",
+  "category": "cancellation",
+  "summary": "The customer wants to cancel their connection due to moving to another city. The agent initiates disconnection and informs the customer about equipment pickup and potential charges.",
+  "customer_sentiment": "neutral",
+  "resolution_status": "resolved",
+  "actions_taken": [
+    {
+      "type": "other",
+      "details": "initiated disconnection"
+    },
+    {
+      "type": "other",
+      "details": "equipment pickup scheduled"
+    }
+  ],
+  "followups_required": [
+    {
+      "owner": "field_team",
+      "due": "2026-02-15",
+      "details": "equipment pickup"
+    }
+  ],
+  "risk_flags": [
+    "none"
+  ],
+  "entities": {
+    "case_ids": [],
+    "plan_prices_inr": [],
+    "time_windows": [
+      "3 days"
+    ],
+    "dates": []
+  },
+  "confidence": 0.9
+}

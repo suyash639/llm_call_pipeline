@@ -1,0 +1,34 @@
+{
+  "call_id": "CALL-0003",
+  "category": "tech_support",
+  "summary": "Customer reported slower internet speed than expected, agent suggested testing with Ethernet and offered a free cable, then refreshed provisioning and instructed customer to restart modem and router.",
+  "customer_sentiment": "neutral",
+  "resolution_status": "pending",
+  "actions_taken": [
+    {
+      "type": "technician_scheduled",
+      "details": "No technician scheduled, but agent offered to ship a free Ethernet cable"
+    },
+    {
+      "type": "other",
+      "details": "Agent refreshed customer's provisioning"
+    }
+  ],
+  "followups_required": [
+    {
+      "owner": "agent",
+      "due": "2026-02-19",
+      "details": "Verify customer's internet speed after restarting modem and router"
+    }
+  ],
+  "risk_flags": [
+    "none"
+  ],
+  "entities": {
+    "case_ids": [],
+    "plan_prices_inr": [],
+    "time_windows": [],
+    "dates": []
+  },
+  "confidence": 0.8
+}

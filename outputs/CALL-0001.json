@@ -1,0 +1,38 @@
+{
+  "call_id": "CALL-0001",
+  "category": "tech_support",
+  "summary": "Customer's internet connection drops every hour, agent schedules a technician visit.",
+  "customer_sentiment": "neutral",
+  "resolution_status": "pending",
+  "actions_taken": [
+    {
+      "type": "technician_scheduled",
+      "details": "tomorrow 10am to 12pm"
+    },
+    {
+      "type": "sms_sent",
+      "details": "confirmation of technician visit"
+    }
+  ],
+  "followups_required": [
+    {
+      "owner": "field_team",
+      "due": "2026-02-13",
+      "details": "technician visit"
+    }
+  ],
+  "risk_flags": [
+    "none"
+  ],
+  "entities": {
+    "case_ids": [],
+    "plan_prices_inr": [],
+    "time_windows": [
+      "10am to 12pm"
+    ],
+    "dates": [
+      "2026-02-13"
+    ]
+  },
+  "confidence": 0.9
+}

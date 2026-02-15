@@ -1,0 +1,42 @@
+{
+  "call_id": "CALL-0010",
+  "category": "privacy",
+  "summary": "Customer is receiving spam calls after sharing their number on the site and wants the issue escalated and confirmed in writing.",
+  "customer_sentiment": "negative",
+  "resolution_status": "pending",
+  "actions_taken": [
+    {
+      "type": "email_sent",
+      "details": "Case ID and privacy policy link"
+    },
+    {
+      "type": "other",
+      "details": "Issue escalated to security team"
+    }
+  ],
+  "followups_required": [
+    {
+      "owner": "security_team",
+      "due": "2026-02-19",
+      "details": "Investigate spam calls and update customer"
+    },
+    {
+      "owner": "agent",
+      "due": "2026-02-14",
+      "details": "Send follow-up email to customer"
+    }
+  ],
+  "risk_flags": [
+    "possible_privacy_issue",
+    "customer_churn_risk"
+  ],
+  "entities": {
+    "case_ids": [
+      "SEC-90021"
+    ],
+    "plan_prices_inr": [],
+    "time_windows": [],
+    "dates": []
+  },
+  "confidence": 0.9
+}

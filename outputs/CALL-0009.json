@@ -1,0 +1,26 @@
+{
+  "call_id": "CALL-0009",
+  "category": "tech_support",
+  "summary": "Customer had no signal due to an unplugged power adapter, issue resolved after plugging it in.",
+  "customer_sentiment": "positive",
+  "resolution_status": "resolved",
+  "actions_taken": [
+    {
+      "type": "other",
+      "details": "Troubleshooting steps provided to customer"
+    }
+  ],
+  "followups_required": [],
+  "risk_flags": [
+    "none"
+  ],
+  "entities": {
+    "case_ids": [],
+    "plan_prices_inr": [],
+    "time_windows": [
+      "2 minutes"
+    ],
+    "dates": []
+  },
+  "confidence": 0.9
+}

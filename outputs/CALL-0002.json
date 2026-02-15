@@ -1,0 +1,38 @@
+{
+  "call_id": "CALL-0002",
+  "category": "billing",
+  "summary": "The customer was charged twice this month and is awaiting reversal of the duplicate payment.",
+  "customer_sentiment": "negative",
+  "resolution_status": "pending",
+  "actions_taken": [
+    {
+      "type": "ticket_created",
+      "details": "Ticket raised for duplicate payment reversal: BRN-55219"
+    },
+    {
+      "type": "email_sent",
+      "details": "Email sent with ticket reference number"
+    }
+  ],
+  "followups_required": [
+    {
+      "owner": "agent",
+      "due": "2026-02-17",
+      "details": "Verify payment reversal"
+    }
+  ],
+  "risk_flags": [
+    "billing_dispute"
+  ],
+  "entities": {
+    "case_ids": [
+      "BRN-55219"
+    ],
+    "plan_prices_inr": [],
+    "time_windows": [
+      "3 to 5 business days"
+    ],
+    "dates": []
+  },
+  "confidence": 0.9
+}

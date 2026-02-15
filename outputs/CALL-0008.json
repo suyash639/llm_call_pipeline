@@ -1,0 +1,29 @@
+{
+  "call_id": "CALL-0008",
+  "category": "plan_change",
+  "summary": "Customer upgraded to 500 Mbps plan for ₹999/month.",
+  "customer_sentiment": "positive",
+  "resolution_status": "resolved",
+  "actions_taken": [
+    {
+      "type": "plan_activated",
+      "details": "Upgraded to 500 Mbps plan"
+    }
+  ],
+  "followups_required": [],
+  "risk_flags": [
+    "none"
+  ],
+  "entities": {
+    "case_ids": [],
+    "plan_prices_inr": [
+      999.0,
+      699.0
+    ],
+    "time_windows": [
+      "15 minutes"
+    ],
+    "dates": []
+  },
+  "confidence": 0.9
+}

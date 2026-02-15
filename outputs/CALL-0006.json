@@ -1,0 +1,24 @@
+{
+  "call_id": "CALL-0006",
+  "category": "tech_support",
+  "summary": "Customer forgot their Wi-Fi password and was guided to find the default password on the router.",
+  "customer_sentiment": "positive",
+  "resolution_status": "resolved",
+  "actions_taken": [
+    {
+      "type": "other",
+      "details": "Provided password retrieval instructions"
+    }
+  ],
+  "followups_required": [],
+  "risk_flags": [
+    "none"
+  ],
+  "entities": {
+    "case_ids": [],
+    "plan_prices_inr": [],
+    "time_windows": [],
+    "dates": []
+  },
+  "confidence": 0.9
+}

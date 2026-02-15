@@ -1,0 +1,36 @@
+{
+  "call_id": "CALL-0007",
+  "category": "tech_support",
+  "summary": "Customer reported slow connection due to a known outage in their area, and was offered a 2-day credit.",
+  "customer_sentiment": "negative",
+  "resolution_status": "resolved",
+  "actions_taken": [
+    {
+      "type": "credit_applied",
+      "details": "2-day credit"
+    },
+    {
+      "type": "sms_sent",
+      "details": "outage updates"
+    }
+  ],
+  "followups_required": [
+    {
+      "owner": "agent",
+      "due": "2026-02-14",
+      "details": "check if outage is resolved"
+    }
+  ],
+  "risk_flags": [
+    "outage"
+  ],
+  "entities": {
+    "case_ids": [],
+    "plan_prices_inr": [],
+    "time_windows": [
+      "2 hours"
+    ],
+    "dates": []
+  },
+  "confidence": 0.9
+}

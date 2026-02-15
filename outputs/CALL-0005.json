@@ -1,0 +1,38 @@
+{
+  "call_id": "CALL-0005",
+  "category": "tech_support",
+  "summary": "The customer's technician visit was rescheduled without their knowledge, and the agent rescheduled for the same day and applied a service credit.",
+  "customer_sentiment": "negative",
+  "resolution_status": "resolved",
+  "actions_taken": [
+    {
+      "type": "technician_scheduled",
+      "details": "Rescheduled for 6pm to 8pm"
+    },
+    {
+      "type": "credit_applied",
+      "details": "1-day service credit"
+    }
+  ],
+  "followups_required": [
+    {
+      "owner": "field_team",
+      "due": "2026-02-12",
+      "details": "Technician visit"
+    }
+  ],
+  "risk_flags": [
+    "none"
+  ],
+  "entities": {
+    "case_ids": [],
+    "plan_prices_inr": [],
+    "time_windows": [
+      "6pm to 8pm"
+    ],
+    "dates": [
+      "2026-02-12"
+    ]
+  },
+  "confidence": 0.9
+}
